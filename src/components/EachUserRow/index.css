@@ -1,0 +1,57 @@
+.each-Row {
+  list-style: none;
+  padding: 10px 20px;
+  text-align: center;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  transition: all 0.2s ease-in;
+}
+
+.each-Row:hover {
+  transform: translateY(-4px);
+  background-color: #c4bdbd;
+}
+
+.actions-card {
+  padding: 4px;
+}
+
+button {
+  border: 1px solid red;
+  border-radius: 10px;
+  padding: 4px 12px;
+  font-size: 16px;
+  margin: 0 6px auto;
+  cursor: pointer;
+}
+
+.delete-button {
+  background-color: red;
+  color: #fff;
+  padding: 4px 20px;
+}
+
+.hide-card {
+  display: none;
+}
+
+.show-card {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: SigninFormPopup 0.2s;
+}
+
+@keyframes SigninFormPopup {
+  from {
+    opacity: 0;
+    top: -200px;
+  }
+  to {
+    top: 50%;
+    opacity: 1;
+  }
+}

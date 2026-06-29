@@ -1,0 +1,52 @@
+.user-management-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid red;
+  padding: 20px;
+  margin-bottom: 10px;
+  width: 90%;
+}
+
+.title {
+  background: linear-gradient(to right, #333, #999);
+  color: transparent;
+  background-clip: text;
+}
+
+.total-list-count {
+  color: #7d7979;
+}
+
+.add-user-btn {
+  background-color: #3e3ed4;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+}
+
+.hide-card {
+  display: none;
+}
+
+.show-card {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: SigninFormPopup 0.2s;
+}
+
+@keyframes SigninFormPopup {
+  from {
+    opacity: 0;
+    top: -200px;
+  }
+  to {
+    top: 50%;
+    opacity: 1;
+  }
+}

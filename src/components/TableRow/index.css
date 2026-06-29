@@ -1,0 +1,22 @@
+.user-list-container {
+  background-color: #ddd;
+  width: 80%;
+}
+
+label {
+  margin: 0 10px auto;
+}
+
+.table-header-options {
+  background-color: #aaa;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.header {
+  padding: 10px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}

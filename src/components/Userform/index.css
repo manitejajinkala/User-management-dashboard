@@ -1,0 +1,32 @@
+.all-input-fields-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  width: 450px;
+  background-color: #2a2e2f;
+  border-radius: 10px;
+  padding: 20px 0;
+}
+
+.input-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-field label {
+  color: #f36c9b;
+  margin-bottom: 10px;
+}
+
+.input-field input {
+  border-radius: 8px;
+  padding: 10px 20px;
+}
+
+.form-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
